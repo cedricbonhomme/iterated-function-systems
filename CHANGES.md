@@ -1,5 +1,18 @@
 # 1.2.0 (unreleased)
 
+- API documentation, published at
+  <https://ocaml.org/p/ifs-fractals> and built locally with `dune build
+  @doc`. The library has an interface file, `lib/ifs_fractals.mli`, in
+  which every type, function and predefined fractal carries a
+  documentation comment, and `doc/index.mld` is the landing page of the
+  package. The interface also settles what the library actually offers:
+  the plumbing of the PNG writer (`output_png`, `add_chunk`,
+  `crc_table`, `encode`, `ramp_color`) and of the Fractint reader
+  (`words`, `group_entries`, `thresholds`, `cumulate`, ...) is no longer
+  exported, along with `select_image`, `pixel_of_point`, `accumulate`
+  and `viewport`. Everything the command and the documented API use is
+  unchanged.
+
 - Fixed: `sierpinski` drew an empty window and `koch` a speck in the
   middle of one. Both had their coefficients written in the order of a
   Fractint table — `a b c d e f` for `x' = a*x + b*y + e` — rather than

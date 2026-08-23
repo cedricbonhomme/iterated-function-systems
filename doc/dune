@@ -1,0 +1,3 @@
+; The package's landing page on ocaml.org, built from index.mld by odoc.
+(documentation
+ (package ifs-fractals))

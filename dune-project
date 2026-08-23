@@ -7,7 +7,7 @@
 (authors "Cédric Bonhomme <cedric@cedricbonhomme.org>")
 (maintainers "Cédric Bonhomme <cedric@cedricbonhomme.org>")
 (license "GPL-3.0-or-later")
-(documentation "https://github.com/cedricbonhomme/iterated-function-systems")
+(documentation "https://ocaml.org/p/ifs-fractals")
 
 (package
  (name ifs-fractals)

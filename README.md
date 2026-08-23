@@ -3,6 +3,7 @@
 [![opam package](https://img.shields.io/badge/opam-ifs--fractals-orange)](https://opam.ocaml.org/packages/ifs-fractals/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21804778.svg)](https://doi.org/10.5281/zenodo.21804778)
 [![tests](https://github.com/cedricbonhomme/iterated-function-systems/actions/workflows/tests.yml/badge.svg)](https://github.com/cedricbonhomme/iterated-function-systems/actions/workflows/tests.yml)
+[![documentation](https://img.shields.io/badge/doc-ocaml.org-brightgreen)](https://ocaml.org/p/ifs-fractals/latest/doc/index.html)
 
 Fractals are images of infinite complexity, characterized by being "similar" to
 themselves in some sense at all scales of magnification.
@@ -135,8 +136,9 @@ Density rendering benefits from more points than the defaults.
 
 ### In your OCaml interpreter
 
-The package also provides a library, so you can play from the interactive
-toplevel:
+The package also provides a library, whose API is documented at
+[ocaml.org/p/ifs-fractals](https://ocaml.org/p/ifs-fractals/latest/doc/index.html),
+so you can play from the interactive toplevel:
 
 ```ocaml
 $ ocaml
@@ -209,6 +211,20 @@ $ dune test
 
 They also run on GitHub Actions, on OCaml 4.14 and 5.3, for every push
 and pull request.
+
+The API documentation is built from the interface file
+`lib/ifs_fractals.mli` and the page in `doc/`, with
+[odoc](https://ocaml.github.io/odoc/):
+
+```bash
+$ opam install odoc
+$ dune build @doc
+$ xdg-open _build/default/_doc/_html/index.html
+```
+
+This is the same documentation that
+[ocaml.org](https://ocaml.org/p/ifs-fractals/latest/doc/index.html) builds
+and publishes for each release.
 
 ### Defining your own fractal
 
