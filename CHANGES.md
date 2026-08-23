@@ -1,4 +1,4 @@
-# 1.2.0 (unreleased)
+# 1.2.0 (2026-08-23)
 
 - API documentation, published at
   <https://ocaml.org/p/ifs-fractals> and built locally with `dune build
@@ -12,7 +12,6 @@
   exported, along with `select_image`, `pixel_of_point`, `accumulate`
   and `viewport`. Everything the command and the documented API use is
   unchanged.
-
 - Fixed: `sierpinski` drew an empty window and `koch` a speck in the
   middle of one. Both had their coefficients written in the order of a
   Fractint table — `a b c d e f` for `x' = a*x + b*y + e` — rather than
