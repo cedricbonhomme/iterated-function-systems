@@ -15,7 +15,9 @@ scaling, rotation and translation) that maps the whole image onto one of its
 parts. It turns out that simply specifying the transforms along
 with a weight for each transform is enough to determine the image.
 
+<div align="center" style="text-align: center;">
 ![Barnsley Fern colored by density](example/barnsley-color.png "The fern's density structure")
+</div>
 
 This project draws them, as an OCaml library and a command-line tool
 packaged together for opam under the name `ifs-fractals`. It offers:
@@ -174,7 +176,9 @@ optional `~width` and `~height`, defaulting to the window's 400x640):
 
 The result:
 
+<div align="center" style="text-align: center;">
 ![Barnsley Fern](example/barnsley.png "Barnsley Fern")
+</div>
 
 ### From a clone of the repository
 
@@ -346,7 +350,9 @@ The result is not a vegvísir — more an eight-armed rune compass whose every
 arm ends in an infinitely recursive copy of the whole — but the family
 resemblance is there:
 
+<div align="center" style="text-align: center;">
 ![Vegvísir](example/vegvisir.png "An IFS take on the vegvísir")
+</div>
 
 Because the symmetry map eats more than half of the random picks without
 plotting anything new, this fractal needs more iterations than the others to
@@ -375,7 +381,9 @@ into spokes; they fill the disk evenly, exactly as in a real sunflower head
 or a romanesco. The second transform plants a bud at the rim, and since every
 bud is a copy of the whole attractor, each one is a rosette made of rosettes:
 
+<div align="center" style="text-align: center;">
 ![Sunflower](example/sunflower.png "Golden-angle phyllotaxis")
+</div>
 
 `lace` is Queen Anne's lace (wild carrot), whose flower is an *umbel*: a dome
 of stalks radiating from one point, each stalk ending in a smaller umbel,
@@ -383,7 +391,9 @@ each of those in smaller umbels still — an umbrella made of umbrellas. Five
 transforms place shrunken, slightly rotated copies of the entire plant along
 the rim of the dome, and a sixth squashes the whole image into the thin stem:
 
+<div align="center" style="text-align: center;">
 ![Queen Anne's lace](example/lace.png "An umbel of umbels")
+</div>
 
 Draw them with `draw sunflower 500000;;` and `draw lace 300000;;`.
 
